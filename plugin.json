@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "chatgpt-remote",
+  "version": "2.0.0",
+  "description": "Переиспользуемый навык безопасного автономного исполнения задач на Windows через Remote Desktop Commander: программное исполнение, прикладные API и GUI при необходимости.",
+  "author": {
+    "name": "Raws Tourix"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "defaultPrompt": "Проверь доступность навыка chatgpt-remote и перечисли его справочные файлы. Не выполняй никаких действий на компьютере.",
+        "developerName": "Raws Tourix",
+        "displayName": "ChatGPT Remote",
+        "longDescription": "Регламент автономной работы на авторизованном компьютере Windows: самодиагностика, программное исполнение, прикладная автоматизация, управление GUI при необходимости, локальные PNG, отчёты, безопасность и проверка результатов. Использует отдельно подключённый Remote Desktop Commander; MCPorter и WindowsMCP — для штатного GUI-канала при необходимости. Не добавляет собственного сервера или разрешений.",
+        "shortDescription": "Удалённая работа на Windows"
+      }
+    }
+  }
+}
